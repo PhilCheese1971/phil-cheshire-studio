@@ -35,6 +35,33 @@ module.exports = function (eleventyConfig) {
     searchPaths: ["src/_includes", "src"]
   });
 
+  eleventyConfig.addTransform("subdomain-links", function (content) {
+    if (process.env.ELEVENTY_RUN_MODE !== "build" || !(this.page.outputPath || "").endsWith(".html")) {
+      return content;
+    }
+
+    const map = {
+      "/recent-web-work": "https://web.philcheese.studio",
+      "/video-and-film-editing": "https://film.philcheese.studio",
+      "/songwriting-and-production": "https://music.philcheese.studio"
+    };
+
+    return content.replace(/href="(\/[^"]*)"/g, (match, path) => {
+      if (path.startsWith("//")) {
+        return match;
+      }
+
+      for (const [folder, subUrl] of Object.entries(map)) {
+        if (path === folder || path.startsWith(`${folder}/`)) {
+          const rest = path.slice(folder.length) || "/";
+          return `href="${subUrl}${rest}"`;
+        }
+      }
+
+      return `href="https://philcheese.studio${path}"`;
+    });
+  });
+
   eleventyConfig.addPlugin(EleventyHtmlBasePlugin);
 
   eleventyConfig.setLibrary("njk", nunjucksEnvironment);
