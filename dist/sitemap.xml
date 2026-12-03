@@ -1,10 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://sitemaps.org">
   <url>
-    <loc>https://philcheese.studio/assets/css/_simple-grid.css</loc>
-    <lastmod>2016-05-19</lastmod>
-  </url>
-  <url>
     <loc>https://philcheese.studio/about-me/</loc>
     <lastmod>2026-10-21</lastmod>
   </url>
@@ -17,38 +13,6 @@
     <lastmod>2026-10-22</lastmod>
   </url>
   <url>
-    <loc>https://philcheese.studio/assets/css/_reset.css</loc>
-    <lastmod>2026-10-23</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/assets/css/_base.css</loc>
-    <lastmod>2026-10-23</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/assets/css/_footer.css</loc>
-    <lastmod>2026-10-23</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/assets/css/_helpers.css</loc>
-    <lastmod>2026-10-23</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/assets/css/_typography.css</loc>
-    <lastmod>2026-10-23</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/assets/css/_variables.css</loc>
-    <lastmod>2026-10-23</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/assets/css/styles.css</loc>
-    <lastmod>2026-10-23</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/assets/css/_nav.css</loc>
-    <lastmod>2026-10-24</lastmod>
-  </url>
-  <url>
     <loc>https://philcheese.studio/other-interests/</loc>
     <lastmod>2026-10-25</lastmod>
   </url>
@@ -59,66 +23,6 @@
   <url>
     <loc>https://music.philcheese.studio/</loc>
     <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/assets/css/_youtube.css</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/case-studies/learn-my-way/</loc>
-    <lastmod>2026-10-25</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/case-studies/ai-gateway/</loc>
-    <lastmod>2026-10-28</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/case-studies/good-things-network/</loc>
-    <lastmod>2026-10-28</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/assets/css/_carousel.css</loc>
-    <lastmod>2026-10-28</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/assets/css/_forms.css</loc>
-    <lastmod>2026-10-28</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/talk-to-me-thanks/</loc>
-    <lastmod>2026-10-28</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/assets/css/_functions.css</loc>
-    <lastmod>2026-10-29</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/assets/css/_gallery.css</loc>
-    <lastmod>2026-10-30</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/assets/css/_audio.css</loc>
-    <lastmod>2026-11-01</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/assets/css/_buttons-links.css</loc>
-    <lastmod>2026-11-04</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/assets/css/_dialog.css</loc>
-    <lastmod>2026-11-04</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/assets/css/_header.css</loc>
-    <lastmod>2026-11-06</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/assets/css/_cards.css</loc>
-    <lastmod>2026-11-08</lastmod>
-  </url>
-  <url>
-    <loc>https://philcheese.studio/assets/css/_content.css</loc>
-    <lastmod>2026-11-08</lastmod>
   </url>
   <url>
     <loc>https://film.philcheese.studio/</loc>
