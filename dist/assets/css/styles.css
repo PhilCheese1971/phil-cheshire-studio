@@ -1973,20 +1973,20 @@ p.lead {
   margin-bottom: 2.5rem;
 }
 
-.cms-richtext {
+.richtext {
   max-width: 46.875rem;
   margin: 0 auto;
 }
-.cms-richtext ul,
-.cms-richtext ol {
+.richtext ul,
+.richtext ol {
   max-width: 46.875rem;
   margin: 0 auto 1.5rem auto;
 }
-.cms-richtext ul li,
-.cms-richtext ol li {
+.richtext ul li,
+.richtext ol li {
   padding-bottom: 1rem;
 }
-.cms-richtext ol, .cms-richtext ul {
+.richtext ol, .richtext ul {
   padding-left: 1.25rem;
 }
 

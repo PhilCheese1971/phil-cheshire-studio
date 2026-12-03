@@ -37,7 +37,7 @@
     {% set link =  currentCaseStudy.fields.caseStudyDetailProjectLink %}
     {% set linkText = currentCaseStudy.fields.caseStudyDetailHeading %}
     {% include 'link-in-new-window.njk' %}    
-    <div class="cms-richtext">
+    <div class="richtext">
         {{ currentCaseStudy.fields.caseStudyDetailContent | toHtml | safe }}
     </div>
   </div>

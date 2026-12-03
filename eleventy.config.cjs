@@ -35,6 +35,27 @@ module.exports = function (eleventyConfig) {
     searchPaths: ["src/_includes", "src"]
   });
 
+  eleventyConfig.addFilter("canonicalUrl", function (pageUrl) {
+    const map = {
+      "/recent-web-work": "https://web.philcheese.studio",
+      "/video-and-film-editing": "https://film.philcheese.studio",
+      "/songwriting-and-production": "https://music.philcheese.studio"
+    };
+
+    for (const [folder, subUrl] of Object.entries(map)) {
+      if (pageUrl === folder || pageUrl.startsWith(`${folder}/`)) {
+        const rest = pageUrl.slice(folder.length) || "/";
+        return `${subUrl}${rest}`;
+      }
+    }
+
+    return `https://philcheese.studio${pageUrl}`;
+  });
+
+  eleventyConfig.addFilter("isoDate", function (dateObj) {
+  return new Date(dateObj).toISOString().split("T")[0];
+});
+
   eleventyConfig.addTransform("subdomain-links", function (content) {
     if (process.env.ELEVENTY_RUN_MODE !== "build" || !(this.page.outputPath || "").endsWith(".html")) {
       return content;

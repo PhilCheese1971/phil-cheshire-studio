@@ -35,13 +35,13 @@
 <p class="lead">
   {{ heading1AndLeadParagraph.fields.leadParagraph | safe }}
 </p>
-<div class="cms-richtext" id="songwriting">
+<div class="richtext" id="songwriting">
   {{ songwritingAndProduction.fields.songwritingTextAndInlineMusic | toHtml | safe }}
 </div>
 <hr>
-<div class="cms-richtext" id="production">
+<div class="richtext" id="production">
   {{ songwritingAndProduction.fields.productionTextAndInlineMusic | toHtml | safe }}
 </div>
-<div class="cms-richtext" id="latest">
+<div class="richtext" id="latest">
   {{ songwritingAndProduction.fields.latestReleases | toHtml | safe }}
 </div>

@@ -18,10 +18,10 @@ headerClass: 'secondary'
 ] %}
 {% include "jump-to-menu.njk" %}
 <p class="lead">{{ otherInterests.fields.tertiaryPageIntro }}</p>
-<div class="cms-richtext" id="writing">
+<div class="richtext" id="writing">
 {{ otherInterests.fields.tertiaryPageContent | toHtml | safe }}
 </div>
-<div class="cms-richtext" id="phonePhotography">
+<div class="richtext" id="phonePhotography">
   {{ otherInterests.fields.secondOtherInterest | toHtml | safe }}
 </div>
 <div class="pswp-gallery" id="gallery" data-base="{{ '/' | url }}">

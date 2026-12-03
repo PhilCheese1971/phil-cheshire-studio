@@ -40,7 +40,7 @@
         {% set linkText = currentCaseStudy.fields.caseStudyDetailHeading %}
         {% include 'link-in-new-window.njk' %}    
         {# {% blockSvg "case-study-rotated" %} #}
-        <div class="cms-richtext">
+        <div class="richtext">
             {{ currentCaseStudy.fields.caseStudyDetailContent | toHtml | safe }}
         </div>
     </div>

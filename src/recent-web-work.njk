@@ -17,7 +17,7 @@
 }
 ---
 <h1>{{ heading1AndLeadParagraph.fields.heading1Text }}</h1>
-<div class="cms-richtext">
+<div class="richtext">
   <p class="lead">
     {{ heading1AndLeadParagraph.fields.leadParagraph | safe }}
   </p>
@@ -28,7 +28,7 @@
         <div aria-hidden="true" class="card__image col-12 col-medium-6"{% if card.fields.projectPhoto %} style="background-image: url('https:{{ card.fields.projectPhoto.fields.file.url }}?fm=webp&w=396&q=80');"{% endif %}>
         </div>        
         <div class="card__content col-12 col-medium-6">
-            <div class="cms-richtext">
+            <div class="richtext">
               {{ card.fields.projectInfoTable | toHtml | safe }}
               {% set link =  card.fields.projectLink %}
               {% set linkText = " the " + card.fields.projectTitle + " site" %}
