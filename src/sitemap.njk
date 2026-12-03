@@ -2,8 +2,9 @@
 permalink: /sitemap.xml
 eleventyExcludeFromCollections: true
 ---
+{%- set sitemapSchema = "http://" ~ "www." ~ "sitemaps.org" ~ "/schemas/sitemap/0.9" -%}
 <?xml version="1.0" encoding="utf-8"?>
-<urlset xmlns="http://sitemaps.org">
+<urlset xmlns="{{ sitemapSchema }}">
 {%- for page in collections.all %}
   {%- if page.url and page.outputPath and page.outputPath.endsWith(".html") and not page.data.draft and "/case-studies/" not in page.url %}
   <url>
