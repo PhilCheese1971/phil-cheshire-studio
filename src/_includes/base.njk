@@ -1,11 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
+        {%- set pageTitle = title or "Phil Cheese Studio" -%}
+        {%- set pageDesc = description or "Phil Cheshire (aka Phil Cheese) — web design and development, video and film editing, and songwriting and music production." -%}
+        {%- set pageUrl = page.url | canonicalUrl -%}
+        {%- set socialImage = ogImage or "https://philcheese.studio" -%}
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- Meta content -->
         <meta name="author" content="Phil Cheshire">
-        <meta name="description" content="Phil Cheshire's portfolio site">
-        <title>{{ title }}</title>
+        <title>{{ pageTitle }}</title>
+        <meta name="description" content="{{ pageDesc }}">
+        <link rel="canonical" href="{{ pageUrl }}">
+        <!-- Open Graph / Social Previews -->
+        <meta property="og:site_name" content="Phil Cheese Studio">
+        <meta property="og:type" content="website">
+        <meta property="og:title" content="{{ pageTitle }}">
+        <meta property="og:description" content="{{ pageDesc }}">
+        <meta property="og:url" content="{{ pageUrl }}">
+        <meta property="og:image" content="{{ socialImage }}">
+        <!-- Twitter / X Card -->
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="{{ pageTitle }}">
+        <meta name="twitter:description" content="{{ pageDesc }}">
+        <meta name="twitter:image" content="{{ socialImage }}">
         <!-- Fav icons -->
         <link rel="icon" type="image/png" href="/assets/images/icons/favicon/favicon-96x96.png" sizes="96x96">
         <link rel="icon" type="image/svg+xml" href="/assets/images/icons/favicon.svg">
@@ -13,7 +31,6 @@
         <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/icons/apple-touch-icon.png">
         <meta name="apple-mobile-web-app-title" content="Phil Cheese">
         <link rel="manifest" href="/assets/images/icons/site.webmanifest">
-        <link rel="canonical" href="{{ page.url | canonicalUrl }}">
         <!-- Fonts -->
         <link rel="preconnect" href="https://googleapis.com">
         <link rel="preconnect" href="https://gstatic.com" crossorigin>
