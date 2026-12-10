@@ -32,13 +32,14 @@
 <div class="case-study-detail--wrapper">
   <div class="case-study-detail__content">
     <p class="lead">{{ currentCaseStudy.fields.caseStudyDetailIntro | safe }}</p>
+    <div class="richtext">
+        {{ currentCaseStudy.fields.caseStudyDetailContent | toHtml | safe }}
+    </div>
     {% set caseStudyCarousel = currentCaseStudy %}
     {% include 'image-carousel.njk' %}
     {% set link =  currentCaseStudy.fields.caseStudyDetailProjectLink %}
     {% set linkText = currentCaseStudy.fields.caseStudyDetailHeading %}
     {% include 'link-in-new-window.njk' %}    
-    <div class="richtext">
-        {{ currentCaseStudy.fields.caseStudyDetailContent | toHtml | safe }}
-    </div>
   </div>
 </div>
+<a href="/{{ heading1AndLeadParagraph.fields.heading1Text | replace(' ', '-') | lower }}/">&lt; back to {{ heading1AndLeadParagraph.fields.heading1Text }}</a>

@@ -1718,6 +1718,10 @@ main section p a {
   font-size: clamp(var(--min) / 16 * 1rem, var(--intercept) / 16 * 1rem + var(--slope) * 100vw, var(--max) / 16 * 1rem);
 }
 
+.richtext h2, .richtext h3 {
+  text-align: left;
+}
+
 header {
   margin-bottom: 3.25rem;
 }
@@ -1991,7 +1995,19 @@ p.lead {
 }
 
 ul.skills-list {
+  text-align: center;
   padding-left: 0;
+}
+ul.skills-list li {
+  margin-top: 0.5rem;
+  margin-bottom: 0.75rem;
+  line-height: 1;
+}
+@media (min-width: 960px) {
+  ul.skills-list li {
+    margin-bottom: 0;
+    margin-top: 0;
+  }
 }
 ul.skills-list li:not(:last-child)::after {
   content: ", ";
@@ -2043,7 +2059,7 @@ ul.skills-list li:not(:last-child)::after {
 .heading-and-skills-list-wrapper h2,
 .heading-and-skills-list-wrapper ul {
   line-height: 1;
-  font-size: var(--font-theme-size-body-largest);
+  font-size: var(--font-theme-size-body-larger);
   color: var(--color-theme-darkest-light);
 }
 .heading-and-skills-list-wrapper ul {
@@ -2093,6 +2109,14 @@ hr.mobile-divider {
     margin-left: -150px;
     padding-left: 150px;
   }
+}
+
+figure {
+  padding-top: 1rem;
+}
+figure figcaption {
+  text-align: center;
+  margin: 1rem 0 2.25rem 0;
 }
 
 .cards {

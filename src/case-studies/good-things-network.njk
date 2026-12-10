@@ -23,7 +23,8 @@
 }
 ---
 <div class="heading-and-link-wrapper">
-    <a href="/{{ heading1AndLeadParagraph.fields.heading1Text | replace(' ', '-') | lower }}/">&lt; back to {{ heading1AndLeadParagraph.fields.heading1Text }}</a>
+    <a href="/{{ heading1AndLeadParagraph.fields.heading1Text | replace(' ', '-') | lower }}/"><strong>&lt; {{ heading1AndLeadParagraph.fields.heading1Text }}</strong>
+    </a>
     <h1>{{ currentCaseStudy.fields.caseStudyDetailHeading }}</h1>
 </div>
 <div class="heading-and-skills-list-wrapper">
@@ -34,14 +35,15 @@
         <p class="lead">
             {{ currentCaseStudy.fields.caseStudyDetailIntro | safe }}
         </p>
-        {% set caseStudyCarousel = currentCaseStudy %}
-        {% include 'image-carousel.njk' %}
-        {% set link =  currentCaseStudy.fields.caseStudyDetailProjectLink %}
-        {% set linkText = currentCaseStudy.fields.caseStudyDetailHeading %}
-        {% include 'link-in-new-window.njk' %}    
-        {# {% blockSvg "case-study-rotated" %} #}
         <div class="richtext">
             {{ currentCaseStudy.fields.caseStudyDetailContent | toHtml | safe }}
         </div>
+        {% set caseStudyCarousel = currentCaseStudy %}
+        {% include 'image-carousel.njk' %}
+        {% set link =  currentCaseStudy.fields.caseStudyDetailProjectLink %}
+        {% set linkText = "the " + currentCaseStudy.fields.caseStudyDetailHeading %}
+        {% include 'link-in-new-window.njk' %}    
     </div>
 </div>
+    <a href="/{{ heading1AndLeadParagraph.fields.heading1Text | replace(' ', '-') | lower }}/"><strong>&lt; {{ heading1AndLeadParagraph.fields.heading1Text }}</strong>
+    </a>

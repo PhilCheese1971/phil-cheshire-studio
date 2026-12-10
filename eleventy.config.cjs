@@ -165,6 +165,18 @@ module.exports = function (eleventyConfig) {
   });
 
   eleventyConfig.addPassthroughCopy({ "node_modules/photoswipe/dist": "photoswipe" });
+  const esc = (s) =>
+    String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+  
+  const changeImgToFigure = (asset) => {
+    const { width, height } = asset.file.details.image;
+    const w = Math.min(width, 1200);
+    const h = Math.round((height * w) / width);
+    const src = `https:${asset.file.url}`;
+    const caption = asset.description ? `<figcaption>${esc(asset.description)}</figcaption>` : "";
+
+    return `<figure><img src="${src}" alt="" width="${w}" height="${h}" loading="lazy">${caption}</figure>`;
+  }
 
   const audioEmbed = (value) => {
     
@@ -242,7 +254,7 @@ module.exports = function (eleventyConfig) {
           }
 
           const fields = node.data.target.fields;
-
+          
           if (fields.musicEmbed) {
             return audioEmbed(fields.musicEmbed);
           }
@@ -261,7 +273,22 @@ module.exports = function (eleventyConfig) {
             return `<ul class="skills-list display-inline">${skills.map((skill) => `<li class="display-inline">${skill}</li>`).join("")}</ul>`;
           }
 
-          return 'Name not found';
+          return 'Entry not found';
+        },
+
+        [BLOCKS.EMBEDDED_ASSET]: (node) => {
+
+          const asset = node.data?.target?.fields;
+
+          if (!asset?.file) {
+            return "";
+          }
+          
+          if (asset?.file) {
+            return changeImgToFigure(asset);
+          }
+
+          return 'Entry not found';
         },
 
         [BLOCKS.PARAGRAPH]: (node, next) => {

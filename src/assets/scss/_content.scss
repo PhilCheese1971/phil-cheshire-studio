@@ -45,8 +45,18 @@ p {
 
 ul {
     &.skills-list {
+        text-align: center;
         padding-left: 0;
+        
         li {
+            margin-top: spacing(0.5);
+            margin-bottom: spacing(0.75);
+            line-height: 1;
+
+        @include breakpoint(medium) {
+            margin-bottom: 0;
+            margin-top: 0;
+        }
             &:not(:last-child)::after {
                 content: ", ";
             }
@@ -102,7 +112,7 @@ ul {
     h2,
     ul {
         line-height: 1;
-        font-size: var(--font-theme-size-body-largest);
+        font-size: var(--font-theme-size-body-larger);
         color: var(--color-theme-darkest-light);
     }
 
@@ -159,4 +169,12 @@ hr {
      
     }
     
+}
+
+figure {
+    padding-top: 1rem;
+    figcaption {
+        text-align: center;
+        margin: 1rem 0 2.25rem 0;
+    }
 }

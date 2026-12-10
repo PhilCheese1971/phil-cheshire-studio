@@ -30,9 +30,7 @@
         <div class="card__content col-12 col-medium-6">
             <div class="richtext">
               {{ card.fields.projectInfoTable | toHtml | safe }}
-              {% set link =  card.fields.projectLink %}
-              {% set linkText = " the " + card.fields.projectTitle + " site" %}
-              {% include 'link-in-new-window.njk' %}
+              <a href="{{ card.fields.projectLink }}">Read more about {{ card.fields.projectTitle }} &gt;</a>
             </div>
         </div>
       </li>

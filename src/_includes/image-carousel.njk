@@ -2,7 +2,7 @@
 <ul class="case-study-carousel">
     {% for image in caseStudyCarousel.fields.caseStudyDetailCarouselImages %}
         <li>
-            <img src="https:{{ image.fields.file.url }}?fm=webp" alt="">
+            <img src="https:{{ image.fields.file.url }}?fm=webp"{% if loop.index == 1 %} fetchpriority="high"{% endif %} alt="">
         </li>
     {% endfor %}
 </ul>
