@@ -25,8 +25,9 @@
 }
 ---
 <div class="heading-and-link-wrapper">
-    <a href="/{{ heading1AndLeadParagraph.fields.heading1Text | replace(' ', '-') | lower }}/">&lt; back to {{ heading1AndLeadParagraph.fields.heading1Text }}</a>
-    <h1>{{ currentCaseStudy.fields.caseStudyDetailHeading }}</h1>
+  <a href="/{{ heading1AndLeadParagraph.fields.heading1Text | replace(' ', '-') | lower }}/"><strong>&lt; {{ heading1AndLeadParagraph.fields.heading1Text }}</strong>
+  </a>    
+  <h1>{{ currentCaseStudy.fields.caseStudyDetailHeading }}</h1>
 </div>
 <div class="heading-and-skills-list-wrapper">
     <h2>{{ currentCaseStudy.fields.caseStudyDetailProjectType }}</h2> {% include 'web-detail-skills-list.njk' %}
@@ -48,4 +49,5 @@
     </div>
 
 </div>
-<a href="/{{ heading1AndLeadParagraph.fields.heading1Text | replace(' ', '-') | lower }}/">&lt; back to {{ heading1AndLeadParagraph.fields.heading1Text }}</a>
+<a href="/{{ heading1AndLeadParagraph.fields.heading1Text | replace(' ', '-') | lower }}/"><strong>&lt; {{ heading1AndLeadParagraph.fields.heading1Text }}</strong>
+</a>
