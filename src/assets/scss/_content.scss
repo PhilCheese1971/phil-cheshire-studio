@@ -1,5 +1,6 @@
 @use "functions" as *;
 @use "simple-grid" as *;
+@use "variables" as *;
 
 h1 {
     margin-bottom: spacing(2.5);
@@ -10,7 +11,7 @@ h1 {
 
 p:not(.card__content__description p),
 p.lead {
-    max-width: rem-calc(750);
+    max-width: rem-calc($max-inner-vw);
     margin: 0 auto spacing(1.5) auto;
 }
 p {
@@ -27,11 +28,11 @@ p {
 }
 
 .richtext {
-    max-width: rem-calc(750);
+    max-width: rem-calc($max-inner-vw);
     margin: 0 auto;
     ul,
     ol {
-        max-width: rem-calc(750);
+        max-width: rem-calc($max-inner-vw);
         margin: 0 auto spacing(1.5) auto;
         li {
             padding-bottom: spacing(1);

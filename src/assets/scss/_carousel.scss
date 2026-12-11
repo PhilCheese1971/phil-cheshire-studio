@@ -7,18 +7,29 @@ ul.case-study-carousel {
   gap: 0;
   border-style: solid;
   border-color: var(--color-theme-darkest);
+  background-color: var(--color-theme-darkest);
   border-width: 4px 52px;
-  overflow-x: hidden;
+  overflow: hidden;
   scroll-snap-type: x mandatory;
   anchor-name: --my-carousel;
   scroll-behavior: smooth;
-  max-width: rem-calc(750);
+  max-width: rem-calc(752);
   margin: 0 auto;
+
 
   li {
     list-style-type: none;
     flex: 0 0 100%;
     scroll-snap-align: center;
+   
+    img {
+      image-rendering: -webkit-optimize-contrast;
+      width: calc(100% + 1px);
+      max-width: none;
+      height: auto;
+      margin-right: -1px;
+      margin-bottom: -1px;
+    }
   }
   &::scroll-button(*) {
     position: absolute;

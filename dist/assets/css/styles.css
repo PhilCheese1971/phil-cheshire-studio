@@ -1965,7 +1965,7 @@ h1.has-jump-to-nav {
 
 p:not(.card__content__description p),
 p.lead {
-  max-width: 46.875rem;
+  max-width: 47rem;
   margin: 0 auto 1.5rem auto;
 }
 
@@ -1978,12 +1978,12 @@ p.lead {
 }
 
 .richtext {
-  max-width: 46.875rem;
+  max-width: 47rem;
   margin: 0 auto;
 }
 .richtext ul,
 .richtext ol {
-  max-width: 46.875rem;
+  max-width: 47rem;
   margin: 0 auto 1.5rem auto;
 }
 .richtext ul li,
@@ -2283,18 +2283,27 @@ ul.case-study-carousel {
   gap: 0;
   border-style: solid;
   border-color: var(--color-theme-darkest);
+  background-color: var(--color-theme-darkest);
   border-width: 4px 52px;
-  overflow-x: hidden;
+  overflow: hidden;
   scroll-snap-type: x mandatory;
   anchor-name: --my-carousel;
   scroll-behavior: smooth;
-  max-width: 46.875rem;
+  max-width: 47rem;
   margin: 0 auto;
 }
 ul.case-study-carousel li {
   list-style-type: none;
   flex: 0 0 100%;
   scroll-snap-align: center;
+}
+ul.case-study-carousel li img {
+  image-rendering: -webkit-optimize-contrast;
+  width: calc(100% + 1px);
+  max-width: none;
+  height: auto;
+  margin-right: -1px;
+  margin-bottom: -1px;
 }
 ul.case-study-carousel::scroll-button(*) {
   position: absolute;
